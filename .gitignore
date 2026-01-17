@@ -38,3 +38,5 @@ checkpoints/*
 # 规则是：忽略文件夹内所有内容，但例外保留 .gitkeep
 !data/.gitkeep
 !checkpoints/.gitkeep
+
+*tcn*

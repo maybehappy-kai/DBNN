@@ -12,7 +12,7 @@ def plot_sample():
 
     # 1. 加载一个样本
     ds = NeuronDataset(split='val')  # 用验证集
-    sample = ds[4]  # 取第一个有脉冲的样本
+    sample = ds[2]  # 取第一个有脉冲的样本
 
     inputs = sample['inputs'].unsqueeze(0).to(device)  # (1, N, T)
     target_raw = sample['target_raw'].numpy().flatten()
@@ -39,9 +39,9 @@ def plot_sample():
     # 画真实电压 (灰色背景)
     plt.plot(target_raw, color='gray', alpha=0.5, label='Ground Truth (Raw)')
     # 画钳制后的回归目标 (蓝色)
-    plt.plot(target_reg, color='blue', alpha=0.6, linestyle='--', label='Target Reg (Clamped)')
+    plt.plot(target_reg, color='blue', alpha=0.6, label='Target Reg (Clamped)')
     # 画模型预测 (红色)
-    plt.plot(pred_v, color='red', linewidth=1.5, label='DBNN Prediction')
+    plt.plot(pred_v, color='red', linewidth=1.0, label='DBNN Prediction')
 
     plt.axhline(y=-50, color='k', linestyle=':', label='Threshold -50mV')
 

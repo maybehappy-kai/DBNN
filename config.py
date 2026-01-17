@@ -58,7 +58,7 @@ class Config:
     V_PRED_DEFAULT_THRESH = -45.0
 
     # 容错窗口 (ms)
-    # 解释：计算 F1/Pre/Rec 时，允许预测点与真实点的时间偏差 [cite: 142]
+    # 解释：计算 F1/Pre/Rec 时，允许预测点与真实点的时间偏差
     T_TOLERANCE = 10.0
 
     # 最佳阈值搜索范围 (Validation阶段使用)
@@ -69,7 +69,7 @@ class Config:
     # ==============================
     # 5. 模型初始化参数 (Model Init)
     # ==============================
-    # 论文建议初始化：rising time const (ms) [cite: 246]
+    # 论文建议初始化：rising time const (ms)
     TAU_R_INIT = 5.0
     # decay time const 通常比 rising 大，可设一个初始值 (如 20ms)，后续让模型自己学
     TAU_D_INIT = 20.0
